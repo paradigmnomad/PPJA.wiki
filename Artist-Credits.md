@@ -32,3 +32,203 @@
 - Trent
 - Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )
 
+
+## Translations
+
+<details>
+<summary><b> German</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods - zirolive69
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat -
+* Fantasy Crops - zirolive69
+* Farmer to Florist -
+* Fresh Meat - zirolive69
+* Fruits and Veggies - zirolive69
+* Mizu's Flowers - zirolive69
+* More Recipes - zirolive69
+* More Trees - zirolive69
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Spanish</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods - Ailer
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat - Ailer
+* Fantasy Crops - Ailer
+* Farmer to Florist - Ailer
+* Fresh Meat - Ailer
+* Fruits and Veggies - Ailer & xcoopx
+* Mizu's Flowers - Ailer
+* More Recipes - Ailer
+* More Trees - Ailer & xcoopx
+* Starbrew Valley - Ailer
+
+</details>
+
+<details>
+<summary><b> French</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat -
+* Fantasy Crops - Lumina
+* Farmer to Florist -
+* Fresh Meat -
+* Fruits and Veggies -
+* Mizu's Flowers -
+* More Recipes -
+* More Trees -
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Hungarian</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat -
+* Fantasy Crops -
+* Farmer to Florist -
+* Fresh Meat -
+* Fruits and Veggies -
+* Mizu's Flowers -
+* More Recipes -
+* More Trees -
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Italian</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat -
+* Fantasy Crops -
+* Farmer to Florist -
+* Fresh Meat -
+* Fruits and Veggies -
+* Mizu's Flowers -
+* More Recipes -
+* More Trees -
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Japanese</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat -
+* Fantasy Crops -
+* Farmer to Florist -
+* Fresh Meat -
+* Fruits and Veggies -
+* Mizu's Flowers -
+* More Recipes -
+* More Trees -
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Korean</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat - qwt246 (EMR - Meat Only)
+* Fantasy Crops - qwt246
+* Farmer to Florist - qwt246
+* Fresh Meat - qwt246
+* Fruits and Veggies -
+* Mizu's Flowers - qwt246
+* More Recipes - qwt246
+* More Trees - qwt246
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Portuguese</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat - gustoteck
+* Fantasy Crops - Trent
+* Farmer to Florist - TranslatersSVBR
+* Fresh Meat - TranslatersSVBR
+* Fruits and Veggies - TranslatersSVBR
+* Mizu's Flowers - TranslatersSVBR
+* More Recipes - gustoteck
+* More Trees - gustoteck
+* Starbrew Valley - 
+
+</details>
+
+<details>
+<summary><b> Russian</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat -
+* Fantasy Crops -
+* Farmer to Florist -
+* Fresh Meat -
+* Fruits and Veggies -
+* Mizu's Flowers -
+* More Recipes -
+* More Trees -
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Turkish</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods -
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat -
+* Fantasy Crops -
+* Farmer to Florist -
+* Fresh Meat -
+* Fruits and Veggies -
+* Mizu's Flowers -
+* More Recipes -
+* More Trees -
+* Starbrew Valley -
+
+</details>
+
+<details>
+<summary><b> Chinese</b> </summary>
+
+* Ancient Crops -
+* Artisan Valley Machine Goods - hydrangea79
+* Cannabis Kit -
+* Even More Recipes + Even More Recipes Meat - hydrangea79
+* Fantasy Crops - hydrangea79
+* Farmer to Florist - hydrangea79
+* Fresh Meat - hydrangea79
+* Fruits and Veggies - hydrangea79
+* Mizu's Flowers - hydrangea79
+* More Recipes - hydrangea79
+* More Trees - hydrangea79
+* Starbrew Valley - hydrangea79
+
+</details>
