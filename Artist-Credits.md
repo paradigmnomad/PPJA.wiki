@@ -6,9 +6,9 @@
 
 ## Core Members of PPJA
 
-- Paradigmnomad
-- SpringsSong
-- Minervamaga
+- [Paradigmnomad](https://www.nexusmods.com/users/26612284) // [ModDrop](https://www.moddrop.com/stardew-valley/profile/159711)
+- [SpringsSong](https://www.moddrop.com/stardew-valley/profile/65577)
+- [Minervamaga](https://www.nexusmods.com/stardewvalley/users/51777556) // [ModDrop](https://www.moddrop.com/stardew-valley/profile/99667)
 
 ## Contributors
 
@@ -31,6 +31,8 @@
 - 6480
 - Trent
 - Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )
+- Undare
+- Geminia
 
 
 ## Translations
