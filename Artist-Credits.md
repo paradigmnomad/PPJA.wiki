@@ -29,7 +29,7 @@
 - Ren
 - Tanpoponoko ( [Coffee Shop](https://www.nexusmods.com/stardewvalley/mods/2108) )
 - peudepeu
-- 6480
+- [6480](https://www.nexusmods.com/users/55537262)
 - Trent
 - Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )
 - Undare
