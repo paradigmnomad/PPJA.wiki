@@ -32,7 +32,7 @@
 - [6480](https://www.nexusmods.com/users/55537262)
 - Trent
 - Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )
-- Undare
+- [Undare](https://www.nexusmods.com/users/12004908)
 - [Geminia](https://www.nexusmods.com/users/52098691)
 
 
