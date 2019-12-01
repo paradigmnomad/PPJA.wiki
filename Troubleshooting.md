@@ -9,6 +9,7 @@ If after reading this FAQ throughly you still have questions, make sure to inclu
     * [Exception Injecting Duplicate Key](#exception-injecting-duplicate-key)
     * [Items Appearing Incorrectly](#items-appearing-incorrectly)
     * [Can't Plant Seeds](#cant-plant-seeds)
+    * [No idea what ____ is!](#no-idea-what-_____-is)
   * [Troubleshooting PPJA Content Packs for Custom Farming Redux](#troubleshooting-ppja-content-packs-for-custom-farming-redux)
     * [Machines Have Turned Into Chests](#machines-have-turned-into-chests)
     * [Machines Only Producing Weeds](#machines-only-producing-weeds)
@@ -122,8 +123,18 @@ There can be numerous reasons for being unable to plant seeds:
 * installing with Vortex
 * [For Modders] creating a sprite that is bigger than the target
 
+### No idea what _____ is!
+
+```
+[Json Assets] No idea what 'Sesame Seeds' is!
+```
+
+Solution: You may be missing a dependency or there is a leftover item in a recipe that's name has been changed/moved to vanilla. Your game will still work as intended with this error.
 
 ## Troubleshooting PPJA Content Packs for Custom Farming Redux
+
+With 1.4 there have been a lot of bugs added to CFR. **REPORT THESE ON THE CFR PAGE**. Do **NOT** report them on any of the PPJA pages as they are out of our control. Any posts asking about CFR bugs will be archived.
+
 ### Machines have turned into chests
 
 Solution: This often occurs when CFR updates or CFR is incompatible with the latest version of the game/SMAPI and the player saves the game. The only way to fix this is to destroy the chests & rebuild the machines either with [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) or manually rebuild them. 
