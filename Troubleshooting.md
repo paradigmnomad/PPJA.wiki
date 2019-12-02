@@ -133,7 +133,7 @@ Solution: You may be missing a dependency or there is a leftover item in a recip
 
 ## Troubleshooting PPJA Content Packs for Custom Farming Redux
 
-With 1.4 there have been a lot of bugs added to CFR. **REPORT THESE ON THE CFR PAGE**. Do **NOT** report them on any of the PPJA pages as they are out of our control. Any posts asking about CFR bugs will be archived.
+With 1.4 there have been a lot of bugs with CFR/JA. Do **NOT** report them on any of the PPJA pages as they are out of our control. Any posts asking about CFR bugs will be archived. We're working with the framework developers to figure out a solution which will take time.
 
 ### Machines have turned into chests
 
