@@ -7,6 +7,7 @@ If after reading this FAQ throughly you still have questions, make sure to inclu
   * [Troubleshooting PPJA Content Packs for Json Assets](#troubleshooting-ppja-content-packs-for-json-assets)
     * [Exception Injecting Given Key](#exception-injecting-given-key)
     * [Exception Injecting Duplicate Key](#exception-injecting-duplicate-key)
+    * [Maxiumum Size 4096](#maximum-size-4096)
     * [Items Appearing Incorrectly](#items-appearing-incorrectly)
     * [Can't Plant Seeds](#cant-plant-seeds)
     * [No idea what ____ is!](#no-idea-what-_____-is)
@@ -107,6 +108,30 @@ Solution: There is already an item with that name. This can happen when:
 
 Double check all folders and rename/delete accordingly. Depending on which version of a pack you installed there may be different folder names for the same product. Ex. PumpkinPie and Pumpkin Pie are the same object but will appear in separate folders due to the space.
 Make sure to install proper compatibility patches when available.
+
+### Maximum size 4096
+
+
+<details>
+  <summary>Example Error</summary>
+  
+   ```
+   Mod crashed when editing asset 'TileSheets\Craftables', which may cause errors in-game. Error details:
+System.NotSupportedException: XNA Framework HiDef profile supports a maximum Texture2D size of 4096.
+   at Microsoft.Xna.Framework.Graphics.ProfileCapabilities.ThrowNotSupportedException(String message, Object arg1, Object arg2)
+   at Microsoft.Xna.Framework.Graphics.Texture2D.ValidateCreationParameters(ProfileCapabilities profile, Int32 width, Int32 height, SurfaceFormat format, Boolean mipMap)
+   at Microsoft.Xna.Framework.Graphics.Texture2D.CreateTexture(GraphicsDevice graphicsDevice, Int32 width, Int32 height, Boolean mipMap, UInt32 usage, _D3DPOOL pool, SurfaceFormat format)
+   at Microsoft.Xna.Framework.Graphics.Texture2D..ctor(GraphicsDevice graphicsDevice, Int32 width, Int32 height)
+   at BlueberryMushroomMachine.Editors.BigCraftablesTilesheetEditor.Edit[T](IAssetData asset) in E:\Dev\Projects\SDV\Projects\BlueberryMushroomMachine\BlueberryMushroomMachine\Editors\BigCraftablesTilesheetEditor.cs:line 29
+   at StardewModdingAPI.Framework.ContentManagers.GameContentManager.ApplyEditors[T](IAssetInfo info, IAssetData asset) in C:\source\_Stardew\SMAPI\src\SMAPI\Framework\ContentManagers\GameContentManager.cs:line 358
+   ```   
+
+From [this](https://smapi.io/log/e90003ca48b044f0b8ef9bdbb18f417c) log.
+   </details>
+
+This is a rare error and should not effect crops, trees, or clothing but may still effect other categories. Stardew Valley's max texture size is 4096. 
+
+Solution: You have too many of something installed. The first part of the error will tell you what the offending category is: `Mod crashed when editing asset 'TileSheets\Craftables'` this means the BigCraftables are extending past the limit of 4096. Removing mods is the only solution to this problem.
 
 ### Items Appearing Incorrectly
 This error will not necessarily have an error in the console window. 
