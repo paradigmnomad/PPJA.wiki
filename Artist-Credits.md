@@ -221,7 +221,7 @@
 <details>
 <summary><b> Chinese</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - kaoiy123﻿
 * Artisan Valley Machine Goods - hydrangea79
 * Cannabis Kit -
 * Even More Recipes + Even More Recipes Meat - hydrangea79
