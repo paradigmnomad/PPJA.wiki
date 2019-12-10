@@ -140,7 +140,7 @@
 * Fresh Meat -
 * Fruits and Veggies - TwelveYO21 
 * Mizu's Flowers - TwelveYO21 
-* More Recipes -
+* More Recipes - TwelveYO21
 * More Trees - TwelveYO21 
 * Starbrew Valley -
 
@@ -150,17 +150,17 @@
 <summary><b> Korean</b> </summary>
 
 * Ancient Crops -
-* Artisan Valley Machine Goods -
+* Artisan Valley Machine Goods - Eeenss 
 * Cannabis Kit -
-* Even More Recipes + Even More Recipes Meat - qwt246 (EMR - Meat Only)
+* Even More Recipes + Even More Recipes Meat - qwt246 (EMR - Meat Only) Eeenss (EMR)
 * Fantasy Crops - qwt246
-* Farmer to Florist - qwt246
+* Farmer to Florist - qwt246 & Eeenss
 * Fresh Meat - qwt246
-* Fruits and Veggies -
-* Mizu's Flowers - qwt246
-* More Recipes - qwt246
-* More Trees - qwt246
-* Starbrew Valley -
+* Fruits and Veggies - Eeenss
+* Mizu's Flowers - qwt246 & Eeenss
+* More Recipes - qwt246 & Eeenss
+* More Trees - qwt246 & Eeenss
+* Starbrew Valley - Eeenss
 
 </details>
 
