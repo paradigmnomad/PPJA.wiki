@@ -35,6 +35,7 @@ Download [Sourcetree](https://www.sourcetreeapp.com/) and install following [the
 Now you have a copy of the repo on your computer to edit!  If you switch to `File Status` on the left, you should get a blank screen with an option to open the folder in File Explorer.  Make any changes you want to the files, then go back to Sourcetree to start merging them.
 
 ![Image of blank File Status screen with "Open in File Explorer" button](https://cdn.discordapp.com/attachments/241795717545328640/654402428707536926/unknown.png)
+
 ![File explorer, open to the PPJA fork, with a modified folder highlighted](https://cdn.discordapp.com/attachments/241795717545328640/654395577215221770/unknown.png)
 
 After making your changes to the files, Sourcetree will automatically detect changes and list the affected files.  Choose `Stage all` to move all files from `unstaged` to `staged`.  This means they are ready to be merged into your Github repo.
