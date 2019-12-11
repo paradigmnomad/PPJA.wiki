@@ -76,4 +76,4 @@ One of the team leads will review the request and approve or deny it.  We can al
 
 ![A closed PR with a comment attached.](https://cdn.discordapp.com/attachments/241795717545328640/654398498749415433/unknown.png)
 
-Congratulations, you successfully submitted a PR!
+Congratulations, you successfully submitted a PR!  See our [[guidelines for translations|Submitting-a-Translation]] as well.
