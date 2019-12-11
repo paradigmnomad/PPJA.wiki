@@ -1,5 +1,13 @@
 For those who have never used Github and have a hard time understanding technical guides, here is a step by step guide for you!
 
+## Contents
+* [Creating a fork](#creating-a-fork)
+* [Clone to Sourcetree](#clone-to-sourcetree)
+* [Committing edits](#committing-edits)
+* [Create a Pull Request](#create-a-pull-request)
+
+## Creating a fork
+
 First, you need to `Fork` the repository (repo for short).  What this does is create a copy of the files you can edit and download to your PC.
 
 ![An image showing the main page of the PPJA repo.  The fork button is circled in red to demonstrate its location](https://cdn.discordapp.com/attachments/241795717545328640/654392830717853696/unknown.png)
@@ -16,9 +24,13 @@ Once it is finished forking, you will be automatically brought to your fork.  Yo
 
 ![Showing the "clone or download" button, with the "copy to clipboard" and "download zip" buttons circled in red and blue, respectively](https://cdn.discordapp.com/attachments/241795717545328640/654393654508650507/unknown.png)
 
-Download Sourcetree and install following their instructions.  Once the app is open, add a repository and choose clone from the menu.  Paste the URL you copied earlier into the first box.  The rest of the fields will auto-complete for you.  Then click `Clone` at the bottom.
+## Clone to Sourcetree
+
+Download [Sourcetree](https://www.sourcetreeapp.com/) and install following [the SDV wiki's instructions](https://stardewvalleywiki.com/Modding:Open_source#First-time_setup).  Once the app is open, add a repository and choose clone from the menu.  Paste the URL you copied earlier into the first box.  The rest of the fields will auto-complete for you.  Then click `Clone` at the bottom.
 
 ![Sourcetree clone repository screen, with information for minervamaga's fork of PPJA shown](https://cdn.discordapp.com/attachments/241795717545328640/654393955638706206/unknown.png)
+
+## Committing edits
 
 Now you have a copy of the repo on your computer to edit!  If you switch to `File Status` on the left, you should get a blank screen with an option to open the folder in File Explorer.  Make any changes you want to the files, then go back to Sourcetree to start merging them.
 
@@ -36,6 +48,8 @@ Once staged, you can add a comment showing what changes you made to the files.  
 If done correctly, you'll see a new point in the timeline under the `History` section.
 
 ![A new point added to the history timeline with our commit we just made](https://cdn.discordapp.com/attachments/241795717545328640/654396400838377492/unknown.png)
+
+## Create a Pull Request
 
 Now it is time to create the pull request (PR).  Open the original PPJA repository in your browser and choose the `Pull Requests` tab.
 
