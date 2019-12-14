@@ -52,7 +52,7 @@
 * Mizu's Flowers - zirolive69
 * More Recipes - zirolive69
 * More Trees - zirolive69
-* Starbrew Valley -
+* Starbrew Valley - Jeardius
 
 </details>
 
@@ -134,7 +134,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
-* Even More Recipes + Even More Recipes Meat -
+* Even More Recipes + Even More Recipes Meat - TwelveYO21 
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
