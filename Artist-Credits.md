@@ -43,7 +43,7 @@
 
 * Ancient Crops -
 * Artisan Valley Machine Goods - zirolive69
-* Cannabis Kit -
+* Cannabis Kit - Jeardius
 * Even More Recipes + Even More Recipes Meat -
 * Fantasy Crops - zirolive69
 * Farmer to Florist -
@@ -156,7 +156,7 @@
 * Fantasy Crops - qwt246
 * Farmer to Florist - qwt246 & Eeenss
 * Fresh Meat - qwt246
-* Fruits and Veggies - Eeenss
+* Fruits and Veggies - Eeenss & dldp 
 * Mizu's Flowers - qwt246 & Eeenss
 * More Recipes - qwt246 & Eeenss
 * More Trees - qwt246 & Eeenss
