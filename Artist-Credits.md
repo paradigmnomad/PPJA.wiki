@@ -132,7 +132,7 @@
 <summary><b> Japanese</b> </summary>
 
 * Ancient Crops -
-* Artisan Valley Machine Goods -
+* Artisan Valley Machine Goods - TwelveYO21 
 * Cannabis Kit -
 * Even More Recipes + Even More Recipes Meat - TwelveYO21 
 * Fantasy Crops -
