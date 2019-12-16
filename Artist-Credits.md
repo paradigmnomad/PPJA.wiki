@@ -59,9 +59,9 @@
 <details>
 <summary><b> Spanish</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - Ellesar
 * Artisan Valley Machine Goods - Ailer
-* Cannabis Kit -
+* Cannabis Kit - Ellesar
 * Even More Recipes + Even More Recipes Meat - Ailer
 * Fantasy Crops - Ailer
 * Farmer to Florist - Ailer
