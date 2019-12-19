@@ -151,7 +151,7 @@
 
 * Ancient Crops -
 * Artisan Valley Machine Goods - Eeenss 
-* Cannabis Kit -
+* Cannabis Kit - overwritten
 * Even More Recipes + Even More Recipes Meat - qwt246 (EMR - Meat Only) Eeenss (EMR)
 * Fantasy Crops - qwt246
 * Farmer to Florist - qwt246 & Eeenss
