@@ -3,6 +3,7 @@ If after reading this FAQ throughly you still have questions, make sure to inclu
 ## Contents
 * [Install](#install)
 * [General Troubleshooting](#general-troubleshooting)
+  * [Can't Craft Certain Machines](#cant-craft-certain-machines)
 * [Common Error Messages](#common-error-messages)
   * [Troubleshooting PPJA Content Packs for Json Assets](#troubleshooting-ppja-content-packs-for-json-assets)
     * [Exception Injecting Given Key](#exception-injecting-given-key)
@@ -11,9 +12,6 @@ If after reading this FAQ throughly you still have questions, make sure to inclu
     * [Items Appearing Incorrectly](#items-appearing-incorrectly)
     * [Can't Plant Seeds](#cant-plant-seeds)
     * [No idea what ____ is!](#no-idea-what-_____-is)
-  * [Troubleshooting PPJA Content Packs for Custom Farming Redux](#troubleshooting-ppja-content-packs-for-custom-farming-redux)
-    * [Machines Have Turned Into Chests](#machines-have-turned-into-chests)
-    * [Machines Only Producing Weeds](#machines-only-producing-weeds)
   * [Unrelated Issues](#unrelated-issues)
     * [NPC's Stay In Their Rooms All Day](#npcs-stay-in-their-rooms-all-day)
     * [Lag](#lag)
@@ -30,7 +28,7 @@ Do not use Vortex to install and of the PPJA packs as this may cause errors.
 ## General Troubleshooting 
 Before posting on the modpage or reporting a bug make sure you have verified you have done these basic steps first:
 
-* You have the latest version of Json Assets and optionally [CustomFarmingRedux](https://www.nexusmods.com/stardewvalley/mods/991) - including their dependencies.
+* You have the latest version of Json Assets and optionally [Producer Framework Mod](https://www.nexusmods.com/stardewvalley/mods/4970) - including their dependencies.
 * You have the latest version of SMAPI that corresponds to your version number.
 * You have the latest version of Stardew Valley and are not using a pirated copy.
 * You have all dependencies. SMAPI will notify you at the top of the [log](https://log.smapi.io/) if a content pack didn't load due to a missing dependency. 
@@ -38,6 +36,12 @@ Before posting on the modpage or reporting a bug make sure you have verified you
 * Double check to make sure you don't have two of the name folder. Example: [JA] Fresh Meat and [JA] Fresh_Meat are the same content pack but with a name change.
 * Make sure there aren't copies of folders inside packs. Example: [JA] Fruits and Veggies/Objects/Aloe & Aloe-copy will produce the [exception injecting duplicate key](#exception-injecting-duplicate-key) error. If you see this it is safe to delete all folders with `-copy` in the name. 
   * The last two errors are easy to overlook. Selecting the `Trace` box on the SMAPI log parser page can help you see if an item is being assigned two or more IDs. [Example](https://imgur.com/VjN8xYM)
+
+### Can't Craft Certain Machines
+
+Artisan Valley 3.0 changed some machines to be unlocked after reaching a certain skill level. Most of these are around level 2-3 in farming and foraging. Keep playing!
+
+We also migrated some machines over to the vanilla machines since we now have that ability. This is intentional.
 
 ## Common Error Messages
 
@@ -156,22 +160,8 @@ There can be numerous reasons for being unable to plant seeds:
 
 Solution: You may be missing a dependency or there is a leftover item in a recipe that's name has been changed/moved to vanilla. Your game will still work as intended with this error.
 
-## Troubleshooting PPJA Content Packs for Custom Farming Redux
-
-With 1.4 there have been a lot of bugs with CFR/JA. Do **NOT** report them on any of the PPJA pages as they are out of our control. Any posts asking about CFR bugs will be archived. We're working with the framework developers to figure out a solution which will take time.
-
-### Machines have turned into chests
-
-Solution: This often occurs when CFR updates or CFR is incompatible with the latest version of the game/SMAPI and the player saves the game. The only way to fix this is to destroy the chests & rebuild the machines either with [CJB Item Spawner](https://www.nexusmods.com/stardewvalley/mods/93) or manually rebuild them. 
-
-### Machines Only Producing Weeds
-Solution: Uninstalling a content pack is the primary cause for this. CFR can't find the output for the input that you put in so it produces weeds.
-
 ## Unrelated Issues
 These are issues that some users report that are not related to JsonAssets. Please stop reporting these, I cannot fix them because the issue is with another mod.
 
 ### NPCs Stay In Their Rooms All Day
 Solution: This is a known bug with Longevity. Every user who has reported this issue has Longevity installed. Removing Longevity will fix this. People who aren't using JsonAssets also are reporting this issue.
-
-### Lag
-Solution: If you have CFR installed, placing too many custom machines can cause your game to lag. According to FreddyKross, this can be solved by going to your `Custom Farming Redux` folder and opening the `config.json`. You can turn off the automation by changing it into `false`. No more lagging, no matter how many machines you place! 
