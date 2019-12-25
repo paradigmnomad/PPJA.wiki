@@ -221,13 +221,13 @@
 <details>
 <summary><b> Chinese</b> </summary>
 
-* Ancient Crops - kaoiy123﻿
-* Artisan Valley Machine Goods - hydrangea79
+* Ancient Crops - kaoiy12
+* Artisan Valley Machine Goods - hydrangea79 & as8987000 
 * Cannabis Kit -
 * Even More Recipes + Even More Recipes Meat - hydrangea79
 * Fantasy Crops - hydrangea79
-* Farmer to Florist - hydrangea79
-* Fresh Meat - hydrangea79
+* Farmer to Florist - hydrangea79 & as8987000 
+* Fresh Meat - hydrangea79 & as8987000 
 * Fruits and Veggies - hydrangea79
 * Mizu's Flowers - hydrangea79
 * More Recipes - hydrangea79
