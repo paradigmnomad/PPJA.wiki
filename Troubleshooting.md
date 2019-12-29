@@ -39,7 +39,7 @@ Before posting on the modpage or reporting a bug make sure you have verified you
 
 ### Can't Craft Certain Machines
 
-Artisan Valley 3.0 changed some machines to be unlocked after reaching a certain skill level. Most of these are around level 2-3 in farming and foraging. Keep playing!
+Artisan Valley 3.0 changed some machines to be unlocked after reaching a certain skill level. These span across all skill levels and skills but concentrate heavily in farming and foraging. A list will be made once we have settled on levels.
 
 We also migrated some machines over to the vanilla machines since we now have that ability. This is intentional.
 
