@@ -44,7 +44,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods - zirolive69
 * Cannabis Kit - Jeardius
-* Even More Recipes + Even More Recipes Meat -
+* Even More Recipes + Even More Recipes Meat -  3dEADto (EMR Only)
 * Fantasy Crops - zirolive69
 * Farmer to Florist -
 * Fresh Meat - zirolive69
