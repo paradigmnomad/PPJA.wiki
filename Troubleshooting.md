@@ -4,6 +4,7 @@ If after reading this FAQ throughly you still have questions, make sure to inclu
 * [Install](#install)
 * [General Troubleshooting](#general-troubleshooting)
   * [Can't Craft Certain Machines](#cant-craft-certain-machines)
+  * [Can't Place Machines Inside](#cant-place-machines-inside)
 * [Common Error Messages](#common-error-messages)
   * [Troubleshooting PPJA Content Packs for Json Assets](#troubleshooting-ppja-content-packs-for-json-assets)
     * [Exception Injecting Given Key](#exception-injecting-given-key)
@@ -13,9 +14,7 @@ If after reading this FAQ throughly you still have questions, make sure to inclu
     * [Can't Plant Seeds](#cant-plant-seeds)
     * [No idea what ____ is!](#no-idea-what-_____-is)
   * [Unrelated Issues](#unrelated-issues)
-    * [NPC's Stay In Their Rooms All Day](#npcs-stay-in-their-rooms-all-day)
-    * [Lag](#lag)
-  
+    * [NPC's Stay In Their Rooms All Day](#npcs-stay-in-their-rooms-all-day)  
 
 ## Install
 1. [Install the latest version of SMAPI](https://smapi.io/).
@@ -42,6 +41,10 @@ Before posting on the modpage or reporting a bug make sure you have verified you
 Artisan Valley 3.0 changed some machines to be unlocked after reaching a certain skill level. These span across all skill levels and skills but concentrate heavily in farming and foraging. A list will be made once we have settled on levels.
 
 We also migrated some machines over to the vanilla machines since we now have that ability. This is intentional.
+
+### Can't Place Machines Inside
+
+This initially was thought to be a PFM issue but it actually how the IDs are assigned via Json Assets. Certain IDs are hardcoded in the game to be outside only objects (think the Bee Houses). As of 12/30/2019 this issue is not resolved and will affect different big craftables depending on which content packs you have installed. There is nothing the PPJA team can do to resolve this.
 
 ## Common Error Messages
 
