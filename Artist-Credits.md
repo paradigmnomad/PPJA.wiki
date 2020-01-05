@@ -44,13 +44,14 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods - zirolive69
 * Cannabis Kit - Jeardius
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat -  3dEADto (EMR Only)
 * Fantasy Crops - zirolive69
 * Farmer to Florist -
 * Fresh Meat - zirolive69
-* Fruits and Veggies - zirolive69
+* Fruits and Veggies - zirolive69 & Lyrandon 
 * Mizu's Flowers - zirolive69
-* More Recipes - zirolive69
+* More Recipes - zirolive69 & Lyrandon 
 * More Trees - zirolive69
 * Starbrew Valley - Jeardius
 
@@ -62,6 +63,7 @@
 * Ancient Crops - Ellesar
 * Artisan Valley Machine Goods - Ailer
 * Cannabis Kit - Ellesar
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat - Ailer
 * Fantasy Crops - Ailer
 * Farmer to Florist - Ailer
@@ -80,12 +82,13 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat -
 * Fantasy Crops - Lumina
 * Farmer to Florist -
-* Fresh Meat -
+* Fresh Meat - Apatheal
 * Fruits and Veggies -
-* Mizu's Flowers -
+* Mizu's Flowers - Apatheal
 * More Recipes -
 * More Trees -
 * Starbrew Valley -
@@ -98,6 +101,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
@@ -116,6 +120,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
@@ -134,6 +139,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods - TwelveYO21 
 * Cannabis Kit -
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat - TwelveYO21 
 * Fantasy Crops -
 * Farmer to Florist -
@@ -149,9 +155,10 @@
 <details>
 <summary><b> Korean</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - HaxtonSale1
 * Artisan Valley Machine Goods - Eeenss 
 * Cannabis Kit - overwritten
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat - qwt246 (EMR - Meat Only) Eeenss (EMR)
 * Fantasy Crops - qwt246
 * Farmer to Florist - qwt246 & Eeenss
@@ -170,6 +177,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat - gustoteck
 * Fantasy Crops - Trent
 * Farmer to Florist - TranslatersSVBR
@@ -188,6 +196,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
@@ -206,6 +215,7 @@
 * Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
+* Christmas Sweets - 
 * Even More Recipes + Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
@@ -224,6 +234,7 @@
 * Ancient Crops - kaoiy12
 * Artisan Valley Machine Goods - hydrangea79 & as8987000 
 * Cannabis Kit -
+* Christmas Sweets - as8987000 
 * Even More Recipes + Even More Recipes Meat - hydrangea79
 * Fantasy Crops - hydrangea79
 * Farmer to Florist - hydrangea79 & as8987000 
