@@ -39,6 +39,8 @@
 
 ## Translations
 
+A HUGE thank you to our translators and everyone who has submitted a correction. Below are the names of the users who have contributed entire translated packs.
+
 <details>
 <summary><b> German</b> </summary>
 
@@ -46,7 +48,8 @@
 * Artisan Valley Machine Goods - zirolive69
 * Cannabis Kit - Jeardius
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat -  3dEADto (EMR Only)
+* Even More Recipes - 
+* Even More Recipes Meat - 3dEADto 
 * Fantasy Crops - zirolive69
 * Farmer to Florist -
 * Fresh Meat - zirolive69
@@ -65,7 +68,8 @@
 * Artisan Valley Machine Goods - Ailer
 * Cannabis Kit - Ellesar
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat - Ailer
+* Even More Recipes - Ailer
+* Even More Recipes Meat - Ailer
 * Fantasy Crops - Ailer
 * Farmer to Florist - Ailer
 * Fresh Meat - Ailer
@@ -84,7 +88,8 @@
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat -
+* Even More Recipes - 
+* Even More Recipes Meat -
 * Fantasy Crops - Lumina
 * Farmer to Florist -
 * Fresh Meat - Apatheal
@@ -103,7 +108,8 @@
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat -
+* Even More Recipes - 
+* Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -122,7 +128,8 @@
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat -
+* Even More Recipes - 
+* Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -141,7 +148,8 @@
 * Artisan Valley Machine Goods - TwelveYO21 
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat - TwelveYO21 
+* Even More Recipes - TwelveYO21
+* Even More Recipes Meat - TwelveYO21 
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -160,7 +168,8 @@
 * Artisan Valley Machine Goods - Eeenss 
 * Cannabis Kit - overwritten
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat - qwt246 (EMR - Meat Only) Eeenss (EMR)
+* Even More Recipes - Eeenss
+* Even More Recipes Meat - qwt246 
 * Fantasy Crops - qwt246
 * Farmer to Florist - qwt246 & Eeenss
 * Fresh Meat - qwt246
@@ -179,7 +188,8 @@
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat - gustoteck
+* Even More Recipes - gustoteck
+* Even More Recipes Meat - gustoteck
 * Fantasy Crops - Trent
 * Farmer to Florist - TranslatersSVBR
 * Fresh Meat - TranslatersSVBR
@@ -198,7 +208,8 @@
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat -
+* Even More Recipes - 
+* Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -217,7 +228,8 @@
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes + Even More Recipes Meat -
+* Even More Recipes - 
+* Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -236,7 +248,8 @@
 * Artisan Valley Machine Goods - hydrangea79 & as8987000 
 * Cannabis Kit -
 * Christmas Sweets - as8987000 
-* Even More Recipes + Even More Recipes Meat - hydrangea79
+* Even More Recipes - hydrangea79
+* Even More Recipes Meat - hydrangea79
 * Fantasy Crops - hydrangea79
 * Farmer to Florist - hydrangea79 & as8987000 
 * Fresh Meat - hydrangea79 & as8987000 
