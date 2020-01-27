@@ -214,7 +214,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
-* Fruits and Veggies -
+* Fruits and Veggies - moroja
 * Mizu's Flowers -
 * More Recipes -
 * More Trees -
