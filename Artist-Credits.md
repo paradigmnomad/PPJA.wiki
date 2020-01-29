@@ -211,13 +211,13 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Christmas Sweets - 
 * Even More Recipes - 
 * Even More Recipes Meat -
-* Fantasy Crops -
+* Fantasy Crops - moroja
 * Farmer to Florist -
-* Fresh Meat -
+* Fresh Meat - moroja
 * Fruits and Veggies - moroja
 * Mizu's Flowers -
 * More Recipes -
-* More Trees -
+* More Trees - moroja
 * Starbrew Valley -
 
 </details>
