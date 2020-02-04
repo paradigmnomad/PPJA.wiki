@@ -198,24 +198,24 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Mizu's Flowers - TranslatersSVBR
 * More Recipes - gustoteck
 * More Trees - gustoteck
-* Starbrew Valley - 
+* Starbrew Valley - Ertila
 
 </details>
 
 <details>
 <summary><b> Russian</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - SentryNekoAneko
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
 * Even More Recipes Meat -
 * Fantasy Crops - moroja
-* Farmer to Florist -
+* Farmer to Florist - SentryNekoAneko
 * Fresh Meat - moroja
 * Fruits and Veggies - moroja
-* Mizu's Flowers -
+* Mizu's Flowers - SentryNekoAneko
 * More Recipes -
 * More Trees - moroja
 * Starbrew Valley -
