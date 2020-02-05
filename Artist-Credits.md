@@ -186,7 +186,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <summary><b> Portuguese</b> </summary>
 
 * Ancient Crops -
-* Artisan Valley Machine Goods -
+* Artisan Valley Machine Goods - Ertila (ertila007)
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - gustoteck
@@ -198,7 +198,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Mizu's Flowers - TranslatersSVBR
 * More Recipes - gustoteck
 * More Trees - gustoteck
-* Starbrew Valley - Ertila
+* Starbrew Valley - Ertila (ertila007)
 
 </details>
 
