@@ -185,10 +185,10 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Portuguese</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - Ertila (ertila007)
 * Artisan Valley Machine Goods - Ertila (ertila007)
 * Cannabis Kit -
-* Christmas Sweets - 
+* Christmas Sweets - Ertila (ertila007)
 * Even More Recipes - gustoteck
 * Even More Recipes Meat - gustoteck
 * Fantasy Crops - Trent
