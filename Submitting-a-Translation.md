@@ -16,7 +16,7 @@ All translation submissions must follow the translation guide listed below (afte
 
 Want to translate an unsupported language? More information can be found at the end.
 
-** If you notice your translations messed up/changed I apologize. For languages that don't use a Latin alphabet Github seems to get confused and not reflect the change.** If I have to manually go in and fix merge conflicts it's hard for me to tell the difference & if it needs corrected.
+**If you notice your translations messed up/changed I apologize. For languages that don't use a Latin alphabet Github seems to get confused and not reflect the change.** If I have to manually go in and fix merge conflicts it's hard for me to tell the difference & if it needs corrected.
 
 ## Translation Guide
 
