@@ -49,7 +49,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Artisan Valley Machine Goods - zirolive69
 * Cannabis Kit - Jeardius
 * Christmas Sweets - 
-* Even More Recipes - 
+* Even More Recipes - 3dEADto 
 * Even More Recipes Meat - 3dEADto 
 * Fantasy Crops - zirolive69
 * Farmer to Florist -
@@ -206,7 +206,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <summary><b> Russian</b> </summary>
 
 * Ancient Crops - SentryNekoAneko
-* Artisan Valley Machine Goods -
+* Artisan Valley Machine Goods - SentryNekoAneko
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
