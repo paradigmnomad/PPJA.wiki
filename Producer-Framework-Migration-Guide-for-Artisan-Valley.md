@@ -118,9 +118,9 @@ With the release of PFM you can now target machines outside of the pack, somethi
 You will have to download these add-on packs separate. 
 
 ### How to use an Artisan Valley machine
-`"ProducerName"` has to match a unique name. If you want to use Artisan Valley Alembic you would type: `"ProducerName": "Alembic"`. You may also want to list Artisan Valley as a dependency in your manifest to ensure users have both installed. But that's it! You can now use any Artisan Valley machine.
+`"ProducerName"` has to match a unique name. If you want to use Artisan Valley Alembic you would type: `"ProducerName": "Alembic"`. You also want to list Artisan Valley as a dependency in your manifest to ensure users have both installed. But that's it! You can now use any Artisan Valley machine.
 
-You can also use any `ProducerName` from other mods (like [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) well.
+You can also use any `ProducerName` from other mods like [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) well.
 
 ### Migrating your CFR pack
 If you have questions we encourage you to check out the [official SDV discord](https://stardewvalley.community/) for more help.
