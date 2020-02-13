@@ -187,7 +187,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 
 * Ancient Crops - Ertila (ertila007)
 * Artisan Valley Machine Goods - Ertila (ertila007)
-* Cannabis Kit -
+* Cannabis Kit - Ertila (ertila007)
 * Christmas Sweets - Ertila (ertila007)
 * Even More Recipes - gustoteck
 * Even More Recipes Meat - gustoteck
@@ -259,5 +259,28 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * More Recipes - hydrangea79
 * More Trees - hydrangea79
 * Starbrew Valley - hydrangea79
+
+</details>
+
+Non-Supported Languages
+
+<details>
+<summary><b> Polish</b> </summary>
+
+* Ancient Crops - 
+* Artisan Valley Machine Goods - 
+* Cannabis Kit -
+* Christmas Sweets - 
+* Even More Recipes - 
+* Even More Recipes Meat - 
+* Fantasy Crops - 
+* Farmer to Florist - 
+* Fresh Meat - 
+* Fruits and Veggies - 
+* Mizu's Flowers - 
+* More Recipes - 
+* More Trees - 
+* Starbrew Valley - 
+* Tailor Mouse - KUNGERMOoN
 
 </details>
