@@ -168,7 +168,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Ancient Crops - HaxtonSale1
 * Artisan Valley Machine Goods - Eeenss 
 * Cannabis Kit - overwritten
-* Christmas Sweets - 
+* Christmas Sweets - KAYA
 * Even More Recipes - Eeenss
 * Even More Recipes Meat - qwt246 
 * Fantasy Crops - qwt246
