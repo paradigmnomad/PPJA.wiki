@@ -2,6 +2,8 @@
 
 - MizuJakkaru, without your [open source sprites](https://community.playstarbound.com/threads/mizus-sprites.136549/) this project would have never began.
 - spacechase0, this entire project was because the framework you created needed content. Thank you for always helping us and being my rubber duck.
+- Digus, for creating PFM for us and listening to our requests. You are a lifesaver.
+- ChronicleCherry for hearing our pleas and creating STF. We can't wait to see how else we can use it in the future.
 - Airyn for the original design for the PPJA header.
 - Everyone who has bug tested for us and contributed ideas to this project!
 
