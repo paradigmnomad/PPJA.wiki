@@ -15,6 +15,7 @@
 
 ## Contributors
 
+In no particular order:
 - Yoseiri
 - Eemie ( [Eemie's Crops](https://www.nexusmods.com/stardewvalley/mods/3523) & initial [Mizu's Flowers](https://www.nexusmods.com/stardewvalley/mods/2028) conversion)
 - ChefRude
@@ -38,6 +39,7 @@
 - [Geminia](https://www.nexusmods.com/users/52098691)
 - gizzymo (Thanks for rewriting our MFM letters!)
 - Hadi
+- Strobe
 
 
 ## Translations
@@ -50,7 +52,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Ancient Crops -
 * Artisan Valley Machine Goods - zirolive69
 * Cannabis Kit - Jeardius
-* Christmas Sweets - 
+* Christmas Sweets - Jeardius
 * Even More Recipes - 3dEADto 
 * Even More Recipes Meat - 3dEADto 
 * Fantasy Crops - zirolive69
