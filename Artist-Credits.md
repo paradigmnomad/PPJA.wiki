@@ -251,7 +251,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 
 * Ancient Crops - kaoiy12
 * Artisan Valley Machine Goods - hydrangea79 & as8987000 
-* Cannabis Kit -
+* Cannabis Kit -yyj1996
 * Christmas Sweets - as8987000 
 * Even More Recipes - hydrangea79
 * Even More Recipes Meat - hydrangea79
