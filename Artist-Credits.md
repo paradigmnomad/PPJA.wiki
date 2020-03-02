@@ -37,10 +37,13 @@ In no particular order:
 - Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )
 - [Undare](https://www.nexusmods.com/users/12004908)
 - [Geminia](https://www.nexusmods.com/users/52098691)
-- gizzymo (Thanks for rewriting our MFM letters!)
 - Hadi
 - Strobe
 
+## Miscellaneous Credits
+
+- Zosa, for their [open source meat and container sprites](https://www.nexusmods.com/stardewvalley/users/55392892?tab=user+files)
+- gizzymo, for rewriting our MFM letters!
 
 ## Translations
 
