@@ -52,14 +52,14 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> German</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - Jeardius
 * Artisan Valley Machine Goods - zirolive69
 * Cannabis Kit - Jeardius
 * Christmas Sweets - Jeardius
 * Even More Recipes - 3dEADto 
 * Even More Recipes Meat - 3dEADto 
 * Fantasy Crops - zirolive69
-* Farmer to Florist -
+* Farmer to Florist - Jeardius
 * Fresh Meat - zirolive69
 * Fruits and Veggies - zirolive69 & Lyrandon 
 * Mizu's Flowers - zirolive69
@@ -182,6 +182,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Farmer to Florist - qwt246 & Eeenss
 * Fresh Meat - qwt246
 * Fruits and Veggies - Eeenss & dldp 
+* Khadija's Recipe Shop - KAYA
 * Mizu's Flowers - qwt246 & Eeenss
 * More Recipes - qwt246 & Eeenss
 * More Trees - qwt246 & Eeenss
