@@ -152,7 +152,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Japanese</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - yakioden411
 * Artisan Valley Machine Goods - TwelveYO21 
 * Cannabis Kit -
 * Christmas Sweets - 
