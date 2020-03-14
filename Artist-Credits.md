@@ -39,6 +39,7 @@ In no particular order:
 - [Geminia](https://www.nexusmods.com/users/52098691)
 - Hadi
 - Strobe
+- KAYA
 
 ## Miscellaneous Credits
 
