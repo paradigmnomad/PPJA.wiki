@@ -93,7 +93,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> French</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - Abdess 
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
@@ -156,7 +156,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Ancient Crops - yakioden411
 * Artisan Valley Machine Goods - TwelveYO21 
 * Cannabis Kit -
-* Christmas Sweets - 
+* Christmas Sweets - TwelveYO21
 * Even More Recipes - TwelveYO21
 * Even More Recipes Meat - TwelveYO21 
 * Fantasy Crops -
