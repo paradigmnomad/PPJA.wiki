@@ -24,6 +24,8 @@ Once it is finished forking, you will be automatically brought to your fork.  Yo
 
 ![Showing the "clone or download" button, with the "copy to clipboard" and "download zip" buttons circled in red and blue, respectively](https://cdn.discordapp.com/attachments/241795717545328640/654393654508650507/unknown.png)
 
+If you already have a forked repo that is behind in commits. See [this guide](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser) on how to update your fork.
+
 ## Clone to Sourcetree
 
 Download [Sourcetree](https://www.sourcetreeapp.com/) and install following [the SDV wiki's instructions](https://stardewvalleywiki.com/Modding:Open_source#First-time_setup).  Once the app is open, add a repository and choose clone from the menu.  Paste the URL you copied earlier into the first box.  The rest of the fields will auto-complete for you.  Then click `Clone` at the bottom.
