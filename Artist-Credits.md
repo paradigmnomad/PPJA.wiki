@@ -15,36 +15,37 @@
 
 ## Contributors
 
-In no particular order:
-- Yoseiri
-- Eemie ( [Eemie's Crops](https://www.nexusmods.com/stardewvalley/mods/3523) & initial [Mizu's Flowers](https://www.nexusmods.com/stardewvalley/mods/2028) conversion)
-- ChefRude
-- MizuJakkaru
-- Rjenyard
-- alba.ch
-- DaBrixter
-- silyn
-- Aquilegia
-- strangelyliteral
-- Walpurgisnacht
-- RabidMuffins
-- ichBinCam
-- Ren
-- Tanpoponoko ( [Coffee Shop](https://www.nexusmods.com/stardewvalley/mods/2108) )
-- peudepeu
 - [6480](https://www.nexusmods.com/users/55537262)
-- Trent
-- Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )
-- [Undare](https://www.nexusmods.com/users/12004908)
+- alba.ch
+- Aquilegia
+- ChefRude
+- DaBrixter
+- Eemie ( [Eemie's Crops](https://www.nexusmods.com/stardewvalley/mods/3523) & initial [Mizu's Flowers](https://www.nexusmods.com/stardewvalley/mods/2028) conversion)
 - [Geminia](https://www.nexusmods.com/users/52098691)
 - Hadi
-- Strobe
+- ichBinCam
 - KAYA
+- Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )*
+- MizuJakkaru
+- peudepeu
+- RabidMuffins
+- Ren
+- Rjenyard
+- silyn
+- strangelyliteral
+- Strobe
+- Tanpoponoko ( [Coffee Shop](https://www.nexusmods.com/stardewvalley/mods/2108) )*
+- Trent
+- [Undare](https://www.nexusmods.com/users/12004908)
+- Walpurgisnacht*
+- Yoseiri
+
+* Detonates honorary member
 
 ## Miscellaneous Credits
 
-- Zosa, for their [open source meat and container sprites](https://www.nexusmods.com/stardewvalley/users/55392892?tab=user+files)
 - gizzymo, for rewriting our MFM letters!
+- Zosa, for their [open source meat and container sprites](https://www.nexusmods.com/stardewvalley/users/55392892?tab=user+files)
 
 ## Translations
 
@@ -94,7 +95,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <summary><b> French</b> </summary>
 
 * Ancient Crops - Abdess 
-* Artisan Valley Machine Goods -
+* Artisan Valley Machine Goods - (Machine Pack) MissBaloo74
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
