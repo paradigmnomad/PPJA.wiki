@@ -272,6 +272,26 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 
 </details>
 
+
+<details>
+<summary><b> Thai</b> </summary>
+
+* Ancient Crops - 
+* Artisan Valley Machine Goods - 
+* Cannabis Kit -
+* Christmas Sweets - 
+* Even More Recipes - 
+* Even More Recipes Meat - 
+* Fantasy Crops - 
+* Farmer to Florist - 
+* Fresh Meat - 
+* Fruits and Veggies - 
+* Mizu's Flowers - 
+* More Recipes - 
+* More Trees - 
+* Starbrew Valley - 
+* Tailor Mouse - 
+
 Non-Supported Languages
 
 <details>
