@@ -11,6 +11,7 @@ We are looking for users to help us translation PPJA into the following language
 - Korean (ko)
 - Turkish (tr)
 - Hungarian (hu)
+- Thai (th)
 
 All translation submissions must follow the translation guide listed below (after 11/26/2019). Any translations that are submitted/uploaded without following this guide will not be included or asked to be taken down. Translations completed prior to SDV 1.4 have been merged into the main PPJA files.
 
@@ -41,6 +42,7 @@ Want to translate an unsupported language? More information can be found at the 
     // "ru": "",
     // "tr": "",
     // "zh": "",
+    // "th": "",
     },
 "SaplingDescriptionLocalization": { 
     // "es": "",
@@ -54,6 +56,7 @@ Want to translate an unsupported language? More information can be found at the 
     // "ru": "",
     // "tr": "",
     // "zh": "",
+    // "th": "",
     }
 ```
 
@@ -72,6 +75,7 @@ Want to translate an unsupported language? More information can be found at the 
     // "ru": "",
     // "tr": "",
     // "zh": "",
+    // "th": "",
     },
 "SeedDescriptionLocalization": { 
     // "es": "",
@@ -85,6 +89,7 @@ Want to translate an unsupported language? More information can be found at the 
     // "ru": "",
     // "tr": "",
     // "zh": "",
+    // "th": "",
     }
 ```
 
@@ -103,6 +108,7 @@ Want to translate an unsupported language? More information can be found at the 
     // "ru": "",
     // "tr": "",
     // "zh": "",
+    // "th": "",
      },
  "DescriptionLocalization": { 
     // "es": "",
@@ -116,6 +122,7 @@ Want to translate an unsupported language? More information can be found at the 
     // "ru": "",
     // "tr": "",
     // "zh": "",
+    // "th": "",
     }
 ```
 
