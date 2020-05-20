@@ -103,7 +103,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Fantasy Crops - Lumina
 * Farmer to Florist -
 * Fresh Meat - Apatheal
-* Fruits and Veggies -
+* Fruits and Veggies - Maxroxas
 * Mizu's Flowers - Apatheal
 * More Recipes -
 * More Trees -
