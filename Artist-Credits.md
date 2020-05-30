@@ -203,7 +203,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Even More Recipes Meat - gustoteck
 * Fantasy Crops - Trent
 * Farmer to Florist - TranslatersSVBR
-* Fresh Meat - TranslatersSVBR
+* Fresh Meat - TranslatersSVBR & Moochizuki
 * Fruits and Veggies - TranslatersSVBR
 * Mizu's Flowers - TranslatersSVBR
 * More Recipes - gustoteck
@@ -217,7 +217,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 
 * Ancient Crops - SentryNekoAneko
 * Artisan Valley Machine Goods - SentryNekoAneko
-* Cannabis Kit -
+* Cannabis Kit - BuslaevLegat
 * Christmas Sweets - 
 * Even More Recipes - 
 * Even More Recipes Meat -
@@ -245,6 +245,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Farmer to Florist -
 * Fresh Meat -
 * Fruits and Veggies -
+* Khadija's Recipe Shop - ANIMAGUS
 * Mizu's Flowers -
 * More Recipes -
 * More Trees -
@@ -265,10 +266,12 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Farmer to Florist - hydrangea79 & as8987000 
 * Fresh Meat - hydrangea79 & as8987000 
 * Fruits and Veggies - hydrangea79
+* Khadija's Recipe Shop - -JACK-
 * Mizu's Flowers - hydrangea79
 * More Recipes - hydrangea79
 * More Trees - hydrangea79
 * Starbrew Valley - hydrangea79
+* Tailor Mouse - motiam
 
 </details>
 
