@@ -295,6 +295,8 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Starbrew Valley - 
 * Tailor Mouse - 
 
+</details>
+
 Non-Supported Languages
 
 <details>
