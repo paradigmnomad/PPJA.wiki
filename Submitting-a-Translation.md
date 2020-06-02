@@ -11,7 +11,7 @@ We are looking for users to help us translation PPJA into the following language
 - Korean (ko)
 - Turkish (tr)
 - Hungarian (hu)
-- Thai (th)
+- Thai (th) *Thai is within the games code but is not listed as a supported language.
 
 All translation submissions must follow the translation guide listed below (after 11/26/2019). Any translations that are submitted/uploaded without following this guide will not be included or asked to be taken down. Translations completed prior to SDV 1.4 have been merged into the main PPJA files.
 
@@ -135,7 +135,7 @@ Please reach out to any of the core members of PPJA with your completed translat
 ## Translation FAQ
 
 #### Q: Do I need to translate every pack?
-  - A: No! We're thrilled if you only translate one pack. Every little bit helps!
+  - A: No! We're thrilled if you only translate one pack. Every little bit helps! 
 #### Q: Can I partially translate a pack?
   - A: While we'd prefer if you could translate the entire pack at once, we understand some packs are large and may not be able to be completed by one person. We will happily take anything you have translated. Only officially supported languages will be accepted for partial translations. Unsupported languages must have the pack complete.
 #### Q: I noticed an error, can I submit a correction?
@@ -144,3 +144,9 @@ Please reach out to any of the core members of PPJA with your completed translat
   - A: It depends. If there is one word or two that's alright but we highly encourage users who are both fluent in English and their native tongue to provide us translations. Google Translate gets A LOT of things wrong.
 #### Q: I noticed some translations are missing. Is that intentional?
   - A: When new items are added it takes awhile to get translations. Please submit any if you can contribute.
+#### Q: What languages do you need the most?
+  - A: Hungarian and Turkish translators are needed the most out of all the officially supported languages. 
+#### Q: Can I submit a translation for KRS or Tailor Mouse?
+  - A: Yes! These are handled a bit differently since they don't use JA but rather the `language` condition in Content Patcher and i18n for other frameworks. If you're not sure on how to do this please reach out to paradigmnomad with your translation and I'll get it added into the main version.
+#### Q: Why did you ask me to remove my uploaded translation from Nexus? Isn't it allowed?
+  - A: Translations often become outdated very quickly due to how often PPJA is updated. This can cause errors. By merging translations into the main file we prevent old versions floating around. Sometimes translation uploads slip through the cracks which is why you may see some on Nexus still. These versions are very outdated and it is not recommended to use them.
