@@ -114,16 +114,16 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Hungarian</b> </summary>
 
-* Ancient Crops -
+* Ancient Crops - Macskasajt05 
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
 * Even More Recipes Meat -
-* Fantasy Crops -
+* Fantasy Crops - Macskasajt05 
 * Farmer to Florist -
 * Fresh Meat -
-* Fruits and Veggies -
+* Fruits and Veggies - Macskasajt05 
 * Mizu's Flowers -
 * More Recipes -
 * More Trees -
