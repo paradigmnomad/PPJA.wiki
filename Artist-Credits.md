@@ -115,7 +115,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <summary><b> Hungarian</b> </summary>
 
 * Ancient Crops - Macskasajt05 
-* Artisan Valley Machine Goods -
+* Artisan Valley Machine Goods - Macskasajt05
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
