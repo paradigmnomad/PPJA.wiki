@@ -116,18 +116,20 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 
 * Ancient Crops - Macskasajt05 
 * Artisan Valley Machine Goods - Macskasajt05
-* Cannabis Kit -
-* Christmas Sweets - 
+* Cannabis Kit - Macskasajt05
+* Christmas Sweets - Macskasajt05 
 * Even More Recipes - 
 * Even More Recipes Meat -
 * Fantasy Crops - Macskasajt05 
 * Farmer to Florist -
 * Fresh Meat -
 * Fruits and Veggies - Macskasajt05 
+* Khadija's Recipe Shop - Macskasajt05  
 * Mizu's Flowers -
 * More Recipes -
-* More Trees -
+* More Trees - Macskasajt05
 * Starbrew Valley -
+* Tailor Mouse - Macskasajt05
 
 </details>
 
