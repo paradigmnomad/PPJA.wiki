@@ -1,25 +1,25 @@
-If after reading this FAQ throughly you still have questions, make sure to include your [SMAPI log](https://log.smapi.io/). I typically ignore posts for help that exclude this. I ignore all help questions that come through private message. 
+If after reading this FAQ thoroughly you still have questions, make sure to include your [SMAPI log](https://log.smapi.io/). I typically ignore posts for help that exclude this. I ignore all help questions that come through private message. I've included some basic JsonAssets troubleshooting but the [official documentation](https://github.com/spacechase0/JsonAssets/blob/master/README.md#troubleshooting) should be consulted when making a pack.
 
 ## Contents
 * [Install](#install)
 * [General Troubleshooting](#general-troubleshooting)
   * [Can't Craft Certain Machines](#cant-craft-certain-machines)
-  * [Can't Place Machines Inside](#cant-place-machines-inside)
 * [Common Error Messages](#common-error-messages)
   * [Troubleshooting PPJA Content Packs for Json Assets](#troubleshooting-ppja-content-packs-for-json-assets)
     * [Exception Injecting Given Key](#exception-injecting-given-key)
     * [Exception Injecting Duplicate Key](#exception-injecting-duplicate-key)
-    * [Maxiumum Size 4096](#maximum-size-4096)
+    * [Maximum Size 4096](#maximum-size-4096)
     * [Items Appearing Incorrectly](#items-appearing-incorrectly)
     * [Can't Plant Seeds](#cant-plant-seeds)
     * [No idea what ____ is!](#no-idea-what-_____-is)
   * [Unrelated Issues](#unrelated-issues)
     * [NPC's Stay In Their Rooms All Day](#npcs-stay-in-their-rooms-all-day)  
+* [See Also](#see-also)
 
 ## Install
 1. [Install the latest version of SMAPI](https://smapi.io/).
 2. Install [this mod from Nexus mods](https://www.nexusmods.com/stardewvalley/mods/1720).
-3. Unzip any Json Assets content packs into `Mods` to install them.
+3. Unzip any JsonAssets content packs into `Mods` to install them.
 4. Run the game using SMAPI.
 
 Do not use Vortex to install and of the PPJA packs as this may cause errors.
@@ -38,13 +38,9 @@ Before posting on the modpage or reporting a bug make sure you have verified you
 
 ### Can't Craft Certain Machines
 
-Artisan Valley 3.0 changed some machines to be unlocked after reaching a certain skill level. These span across all skill levels and skills but concentrate heavily in farming and foraging. A list will be made once we have settled on levels.
+Artisan Valley 3.0 changed some machines to be unlocked after reaching a certain skill level. These span across all skill levels and skills but concentrate heavily in farming and foraging. You can read about unlocked conditions [here](https://mouseypounds.github.io/ppja-ref/index.html).
 
 We also migrated some machines over to the vanilla machines since we now have that ability. This is intentional.
-
-### Can't Place Machines Inside
-
-This initially was thought to be a PFM issue but it actually how the IDs are assigned via Json Assets. Certain IDs are hardcoded in the game to be outside only objects (think the Bee Houses). As of 12/30/2019 this issue is not resolved and will affect different big craftables depending on which content packs you have installed. There is nothing the PPJA team can do to resolve this.
 
 ## Common Error Messages
 
@@ -118,6 +114,7 @@ Make sure to install proper compatibility patches when available.
 
 ### Maximum size 4096
 
+This issue should be resolved as limits have been removed. If you are still experiencing this you'll need to update JsonAssets & SpaceCore. 
 
 <details>
   <summary>Example Error</summary>
@@ -131,9 +128,7 @@ System.NotSupportedException: XNA Framework HiDef profile supports a maximum Tex
    at Microsoft.Xna.Framework.Graphics.Texture2D..ctor(GraphicsDevice graphicsDevice, Int32 width, Int32 height)
    at BlueberryMushroomMachine.Editors.BigCraftablesTilesheetEditor.Edit[T](IAssetData asset) in E:\Dev\Projects\SDV\Projects\BlueberryMushroomMachine\BlueberryMushroomMachine\Editors\BigCraftablesTilesheetEditor.cs:line 29
    at StardewModdingAPI.Framework.ContentManagers.GameContentManager.ApplyEditors[T](IAssetInfo info, IAssetData asset) in C:\source\_Stardew\SMAPI\src\SMAPI\Framework\ContentManagers\GameContentManager.cs:line 358
-   ```   
-
-From [this](https://smapi.io/log/e90003ca48b044f0b8ef9bdbb18f417c) log.
+```   
    </details>
 
 This is a rare error and should not effect crops, trees, or clothing but may still effect other categories. Stardew Valley's max texture size is 4096. 
@@ -143,7 +138,7 @@ Solution: You have too many of something installed. The first part of the error 
 ### Items Appearing Incorrectly
 This error will not necessarily have an error in the console window. 
 
-This issue should be resolved with JA v1.4.0. If it is still happening make sure you have the latest version of both SDV and JA and report the issue.
+ID scrambling is a fact of life with JA. We're not sure what causes it but uninstalling packs & installing new ones is often a common feature. If the name of an object is wrong Example: Parsley Wine, even though the name is wrong the object retains its sell value of what it actually is. Selling these items will resolve that issue.
 
 ### Can't Plant Seeds
 This error will not necessarily have an error in the console window. 
@@ -168,3 +163,8 @@ These are issues that some users report that are not related to JsonAssets. Plea
 
 ### NPCs Stay In Their Rooms All Day
 Solution: This is a known bug with Longevity. Every user who has reported this issue has Longevity installed. Removing Longevity will fix this. People who aren't using JsonAssets also are reporting this issue.
+
+## See Also
+
+* [JsonAssets Documentation](https://github.com/spacechase0/JsonAssets/blob/master/README.md);
+* If you need help, feel free to join the Stardew Valley Discord.
