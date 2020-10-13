@@ -59,7 +59,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit - Jeardius
 * Christmas Sweets - Jeardius
 * Even More Recipes - 3dEADto 
-* Even More Recipes Meat - 3dEADto 
 * Fantasy Crops - zirolive69
 * Farmer to Florist - Jeardius
 * Fresh Meat - zirolive69
@@ -79,7 +78,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit - Ellesar
 * Christmas Sweets - 
 * Even More Recipes - Ailer
-* Even More Recipes Meat - Ailer
 * Fantasy Crops - Ailer
 * Farmer to Florist - Ailer
 * Fresh Meat - Ailer
@@ -99,7 +97,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
-* Even More Recipes Meat -
 * Fantasy Crops - Lumina
 * Farmer to Florist -
 * Fresh Meat - Apatheal
@@ -119,7 +116,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit - Macskasajt05
 * Christmas Sweets - Macskasajt05 
 * Even More Recipes - 
-* Even More Recipes Meat -
 * Fantasy Crops - Macskasajt05 
 * Farmer to Florist -
 * Fresh Meat - Macskasajt05
@@ -141,7 +137,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
-* Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -161,7 +156,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit -
 * Christmas Sweets - TwelveYO21
 * Even More Recipes - TwelveYO21
-* Even More Recipes Meat - TwelveYO21 
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -181,7 +175,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit - overwritten
 * Christmas Sweets - KAYA
 * Even More Recipes - Eeenss
-* Even More Recipes Meat - qwt246 
 * Fantasy Crops - qwt246
 * Farmer to Florist - qwt246 & Eeenss
 * Fresh Meat - qwt246
@@ -202,10 +195,9 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit - Ertila (ertila007)
 * Christmas Sweets - Ertila (ertila007)
 * Even More Recipes - gustoteck
-* Even More Recipes Meat - gustoteck
 * Fantasy Crops - Trent
 * Farmer to Florist - TranslatersSVBR
-* Fresh Meat - TranslatersSVBR & Moochizuki
+* Fresh Meat - TranslatersSVBR, Moochizuki, & gustoteck
 * Fruits and Veggies - TranslatersSVBR
 * Mizu's Flowers - TranslatersSVBR
 * More Recipes - gustoteck
@@ -222,7 +214,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit - BuslaevLegat
 * Christmas Sweets - 
 * Even More Recipes - 
-* Even More Recipes Meat -
 * Fantasy Crops - moroja
 * Farmer to Florist - SentryNekoAneko
 * Fresh Meat - moroja
@@ -242,7 +233,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
-* Even More Recipes Meat -
 * Fantasy Crops -
 * Farmer to Florist -
 * Fresh Meat -
@@ -263,7 +253,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit -yyj1996
 * Christmas Sweets - as8987000 
 * Even More Recipes - hydrangea79
-* Even More Recipes Meat - hydrangea79
 * Fantasy Crops - hydrangea79
 * Farmer to Florist - hydrangea79 & as8987000 
 * Fresh Meat - hydrangea79 & as8987000 
@@ -286,7 +275,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Cannabis Kit -
 * Christmas Sweets - 
 * Even More Recipes - 
-* Even More Recipes Meat - 
 * Fantasy Crops - 
 * Farmer to Florist - 
 * Fresh Meat - 
@@ -308,8 +296,7 @@ Non-Supported Languages
 * Artisan Valley Machine Goods - 
 * Cannabis Kit -
 * Christmas Sweets - 
-* Even More Recipes - 
-* Even More Recipes Meat - 
+* Even More Recipes -  
 * Fantasy Crops - 
 * Farmer to Florist - 
 * Fresh Meat - 
