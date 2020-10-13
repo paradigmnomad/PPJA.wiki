@@ -122,7 +122,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Even More Recipes Meat -
 * Fantasy Crops - Macskasajt05 
 * Farmer to Florist -
-* Fresh Meat -
+* Fresh Meat - Macskasajt05
 * Fruits and Veggies - Macskasajt05 
 * Khadija's Recipe Shop - Macskasajt05  
 * Mizu's Flowers -
