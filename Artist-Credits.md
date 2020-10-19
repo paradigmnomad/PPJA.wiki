@@ -100,9 +100,9 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Fantasy Crops - Lumina
 * Farmer to Florist -
 * Fresh Meat - Apatheal
-* Fruits and Veggies - Maxroxas
+* Fruits and Veggies - Maxroxas & Wailwolf
 * Mizu's Flowers - Apatheal
-* More Recipes -
+* More Recipes - Wailwolf
 * More Trees -
 * Starbrew Valley -
 
@@ -121,7 +121,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Fresh Meat - Macskasajt05
 * Fruits and Veggies - Macskasajt05 
 * Khadija's Recipe Shop - Macskasajt05  
-* Mizu's Flowers -
+* Mizu's Flowers - Macskasajt05
 * More Recipes -
 * More Trees - Macskasajt05
 * Starbrew Valley -
