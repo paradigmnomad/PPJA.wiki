@@ -40,7 +40,7 @@
 - Walpurgisnacht*
 - Yoseiri
 
-* Detonates honorary member
+`*` Detonates honorary member
 
 ## Miscellaneous Credits
 
