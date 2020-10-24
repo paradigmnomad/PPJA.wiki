@@ -117,8 +117,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Fantasy Crops - Macskasajt05 
 * Farmer to Florist -
 * Fresh Meat - Macskasajt05
-* Fruits and Veggies - Macskasajt05 
-* Khadija's Recipe Shop - Macskasajt05  
+* Fruits and Veggies - Macskasajt05  
 * Mizu's Flowers - Macskasajt05
 * More Recipes -
 * More Trees - Macskasajt05
@@ -235,7 +234,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Farmer to Florist -
 * Fresh Meat -
 * Fruits and Veggies -
-* Khadija's Recipe Shop - ANIMAGUS
 * Mizu's Flowers -
 * More Recipes -
 * More Trees -
@@ -255,7 +253,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Farmer to Florist - hydrangea79 & as8987000 
 * Fresh Meat - hydrangea79 & as8987000 
 * Fruits and Veggies - hydrangea79
-* Khadija's Recipe Shop - -JACK-
 * Mizu's Flowers - hydrangea79
 * More Recipes - hydrangea79
 * More Trees - hydrangea79
