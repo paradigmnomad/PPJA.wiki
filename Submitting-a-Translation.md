@@ -145,8 +145,8 @@ Please reach out to any of the core members of PPJA with your completed translat
 #### Q: I noticed some translations are missing. Is that intentional?
   - A: When new items are added it takes awhile to get translations. Please submit any if you can contribute.
 #### Q: What languages do you need the most?
-  - A: Hungarian and Turkish translators are needed the most out of all the officially supported languages. 
-#### Q: Can I submit a translation for KRS or Tailor Mouse?
+  - A: Italian and Turkish translators are needed the most out of all the officially supported languages. 
+#### Q: Can I submit a translation for Tailor Mouse?
   - A: Yes! These are handled a bit differently since they don't use JA but rather the `language` condition in Content Patcher and i18n for other frameworks. If you're not sure on how to do this please reach out to paradigmnomad with your translation and I'll get it added into the main version.
 #### Q: Why did you ask me to remove my uploaded translation from Nexus? Isn't it allowed?
   - A: Translations often become outdated very quickly due to how often PPJA is updated. This can cause errors. By merging translations into the main file we prevent old versions floating around. Sometimes translation uploads slip through the cracks which is why you may see some on Nexus still. These versions are very outdated and it is not recommended to use them.
