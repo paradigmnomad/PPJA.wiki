@@ -90,18 +90,18 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> French</b> </summary>
 
-* Ancient Crops - Abdess 
-* Artisan Valley Machine Goods - (Machine Pack) MissBaloo74
-* Cannabis Kit -
-* Christmas Sweets - 
-* Even More Recipes - 
-* Fantasy Crops - Lumina
+* Ancient Crops - Abdess & Wailwolf
+* Artisan Valley Machine Goods - MissBaloo74 & Wailwolf
+* Cannabis Kit - Wailwolf
+* Christmas Sweets - Wailwolf
+* Even More Recipes - Wailwolf
+* Fantasy Crops - Lumina & Wailwolf
 * Farmer to Florist -
-* Fresh Meat - Apatheal
+* Fresh Meat - Apatheal & Wailwolf
 * Fruits and Veggies - Maxroxas & Wailwolf
-* Mizu's Flowers - Apatheal
+* Mizu's Flowers - Apatheal & Wailwolf
 * More Recipes - Wailwolf
-* More Trees -
+* More Trees - Wailwolf
 * Starbrew Valley -
 
 </details>
