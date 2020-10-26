@@ -24,12 +24,14 @@
 - ichBinCam
 - KAYA
 - Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )*
+- minervamaga
 - MizuJakkaru
 - peudepeu
 - RabidMuffins
 - Ren
 - Rjenyard
 - silyn
+- SpringsSong
 - strangelyliteral
 - Strobe
 - Tanpoponoko ( [Coffee Shop](https://www.nexusmods.com/stardewvalley/mods/2108) )*
