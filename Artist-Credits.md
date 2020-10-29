@@ -190,18 +190,19 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <summary><b> Portuguese</b> </summary>
 
 * Ancient Crops - Ertila (ertila007)
-* Artisan Valley Machine Goods - Ertila (ertila007)
-* Cannabis Kit - Ertila (ertila007)
-* Christmas Sweets - Ertila (ertila007)
-* Even More Recipes - gustoteck
+* Artisan Valley Machine Goods - Ertila (ertila007) & CHECHEU897777777
+* Cannabis Kit - Ertila (ertila007) & CHECHEU897777777
+* Christmas Sweets - Ertila (ertila007) & CHECHEU897777777
+* Even More Recipes - gustoteck & CHECHEU897777777
 * Fantasy Crops - Trent
-* Farmer to Florist - TranslatersSVBR
-* Fresh Meat - TranslatersSVBR, Moochizuki, & gustoteck
-* Fruits and Veggies - TranslatersSVBR
+* Farmer to Florist - TranslatersSVBR &  HECHEU897777777
+* Fresh Meat - TranslatersSVBR, Moochizuki, gustoteck, & CHECHEU897777777
+* Fruits and Veggies - TranslatersSVBR & CHECHEU897777777
 * Mizu's Flowers - TranslatersSVBR
-* More Recipes - gustoteck
-* More Trees - gustoteck
-* Starbrew Valley - Ertila (ertila007)
+* More Recipes - gustoteck & CHECHEU897777777
+* More Trees - gustoteck & CHECHEU897777777
+* Starbrew Valley - Ertila (ertila007) & CHECHEU897777777
+* Tailor Mouse - CHECHEU897777777
 
 </details>
 
