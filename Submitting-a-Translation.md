@@ -130,7 +130,7 @@ Want to translate an unsupported language? More information can be found at the 
 
 While SDV does a great job at including a wide variety of languages, we understand it may not support your language. We encourage users to still complete these translations and we will upload them on the official PPJA pages as optional files. If we get enough unsupported language submissions these will likely be merged into "Mega Packs" for that language & a new translation hub will be created.
 
-Please reach out to any of the core members of PPJA with your completed translation.
+Please reach out to Paradigmnomad with your completed translation.
 
 ## Translation FAQ
 
