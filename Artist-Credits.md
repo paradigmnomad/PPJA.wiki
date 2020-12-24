@@ -47,6 +47,11 @@
 - gizzymo, for rewriting our MFM letters!
 - Zosa, for their [open source meat and container sprites](https://www.nexusmods.com/stardewvalley/users/55392892?tab=user+files)
 
+## Stock Assets (Paid)
+- [artoftic](https://artoftic.itch.io/pixelart-16x16-fooddrinks)
+- [pixeltier](https://pixeltier.itch.io/pixeltiers-food-rpg-icon-set) 
+- [cyangmou](https://cyangmou.itch.io/pixel-art-food-cooking-1616)
+
 ## Translations
 
 A HUGE thank you to our translators and everyone who has submitted a correction. Below are the names of the users who have contributed entire translated packs.
