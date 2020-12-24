@@ -1,5 +1,7 @@
 ![Producer Framework Migration Guide for Artisan Valley](https://i.imgur.com/cvDTlUD.png)
 
+**This guide is no longer being updated or maintained.**
+
 ## Contents
 * [Introduction](#introduction)
   * [What's New](#whats-new)
@@ -42,7 +44,7 @@ Artisan Valley 3.0 adds some new features to hopefully extend the length of game
 
 This assumes you have installed Producer Framework Mod already.
 
-1. Delete all pre-existing Artisan Valley folders ([CFR] Artisan Valley and [JA] Artisan Valley Machine Goods, inside [PPJA] Artisan Valley). This is important for [the tool](https://www.nexusmods.com/stardewvalley/mods/4972) to run properly.
+1. Delete all pre-existing Artisan Valley folders ([CFR] Artisan Valley and [JA] Artisan Valley Machine Goods, inside [PPJA] Artisan Valley). This is important for [the tool](https://www.nexusmods.com/stardewvalley/mods/4972) to run properly. **(Tool is broken in SDV 1.5)**
 2. [Install the latest version of Artisan Valley](https://www.nexusmods.com/stardewvalley/mods/1926) *Version 3.0 or later supports Producer Framework Mod.* Artisan Valley 3.0 has a mod that will automatically convert any pre-existing CFR machines into BigCraftables. If you're having trouble follow the [Manually Uninstalling CFR Guide](#manually-uninstalling-custom-farming-redux).
 3. Install the latest version of: [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720), [SpaceCore](https://www.nexusmods.com/stardewvalley/mods/1348), [Mail Framework Mod](https://www.nexusmods.com/stardewvalley/mods/1536), [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915), & [PPJA Collection](https://www.nexusmods.com/stardewvalley/mods/1935).
 4. *Optional* Install [Custom Cask Mod](https://www.nexusmods.com/stardewvalley/mods/2642) to age alcohols in casks.
@@ -112,7 +114,7 @@ With the release of PFM you can now target machines outside of the pack, somethi
 * [Sweet Tooth](https://www.nexusmods.com/stardewvalley/mods/1897)
 * [BFAV Phoenixes](https://www.nexusmods.com/stardewvalley/mods/4846)
 * [Trent's New Animals](https://www.nexusmods.com/stardewvalley/mods/3634)
-* [Ancient Crop](https://www.nexusmods.com/stardewvalley/mods/4472)
+* [Ancient Crops](https://www.nexusmods.com/stardewvalley/mods/4472)
 * [Murrthecat's BFAV Quails](https://www.nexusmods.com/stardewvalley/mods/4847)
 
 You will have to download these add-on packs separate. 
@@ -124,7 +126,4 @@ You can also use any `ProducerName` from other mods like [Farmer to Florist](htt
 
 ### Migrating your CFR pack
 If you have questions we encourage you to check out the [official SDV discord](https://stardewvalley.community/) for more help.
-
-If you are struggling and would like PPJA to help you convert your pack please send me a [direct message on Nexus](https://www.nexusmods.com/users/26612284) with a link to your CFR pack and we'll see what we can do :) Once you do two or three patches it becomes much easier. Artisan Valley only took maybe an hour to convert.
-
 
