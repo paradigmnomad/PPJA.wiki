@@ -59,7 +59,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> German</b> </summary>
 
-* Ancient Crops - Jeardius
 * Artisan Valley Machine Goods - zirolive69
 * Cannabis Kit - Jeardius
 * Christmas Sweets - Jeardius
@@ -78,7 +77,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Spanish</b> </summary>
 
-* Ancient Crops - Ellesar
 * Artisan Valley Machine Goods - Ailer
 * Cannabis Kit - Ellesar
 * Christmas Sweets - 
@@ -97,7 +95,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> French</b> </summary>
 
-* Ancient Crops - Abdess & Wailwolf
 * Artisan Valley Machine Goods - MissBaloo74 & Wailwolf
 * Cannabis Kit - Wailwolf
 * Christmas Sweets - Wailwolf
@@ -116,7 +113,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Hungarian</b> </summary>
 
-* Ancient Crops - Macskasajt05 
 * Artisan Valley Machine Goods - Macskasajt05
 * Cannabis Kit - Macskasajt05
 * Christmas Sweets - Macskasajt05 
@@ -136,7 +132,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Italian</b> </summary>
 
-* Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
@@ -155,7 +150,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Japanese</b> </summary>
 
-* Ancient Crops - yakioden411
 * Artisan Valley Machine Goods - TwelveYO21 
 * Cannabis Kit -
 * Christmas Sweets - TwelveYO21
@@ -174,7 +168,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Korean</b> </summary>
 
-* Ancient Crops - HaxtonSale1
 * Artisan Valley Machine Goods - Eeenss 
 * Cannabis Kit - overwritten
 * Christmas Sweets - KAYA
@@ -194,7 +187,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Portuguese</b> </summary>
 
-* Ancient Crops - Ertila (ertila007)
 * Artisan Valley Machine Goods - Ertila (ertila007) & CHECHEU897777777
 * Cannabis Kit - Ertila (ertila007) & CHECHEU897777777
 * Christmas Sweets - Ertila (ertila007) & CHECHEU897777777
@@ -214,7 +206,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Russian</b> </summary>
 
-* Ancient Crops - SentryNekoAneko
 * Artisan Valley Machine Goods - SentryNekoAneko
 * Cannabis Kit - BuslaevLegat
 * Christmas Sweets - 
@@ -233,7 +224,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Turkish</b> </summary>
 
-* Ancient Crops -
 * Artisan Valley Machine Goods -
 * Cannabis Kit -
 * Christmas Sweets - 
@@ -252,7 +242,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Chinese</b> </summary>
 
-* Ancient Crops - kaoiy12
 * Artisan Valley Machine Goods - hydrangea79 & as8987000 
 * Cannabis Kit -yyj1996
 * Christmas Sweets - as8987000 
@@ -273,7 +262,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Thai</b> </summary>
 
-* Ancient Crops - 
 * Artisan Valley Machine Goods - 
 * Cannabis Kit -
 * Christmas Sweets - 
@@ -295,7 +283,6 @@ Non-Supported Languages
 <details>
 <summary><b> Polish</b> </summary>
 
-* Ancient Crops - 
 * Artisan Valley Machine Goods - 
 * Cannabis Kit -
 * Christmas Sweets - 
