@@ -224,18 +224,19 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> Turkish</b> </summary>
 
-* Artisan Valley Machine Goods -
+* Artisan Valley Machine Goods - KeDili
 * Cannabis Kit -
-* Christmas Sweets - 
-* Even More Recipes - 
-* Fantasy Crops -
-* Farmer to Florist -
-* Fresh Meat -
-* Fruits and Veggies -
-* Mizu's Flowers -
-* More Recipes -
-* More Trees -
+* Christmas Sweets - KeDili
+* Even More Recipes - KeDili
+* Fantasy Crops - KeDili
+* Farmer to Florist - KeDili
+* Fresh Meat - KeDili
+* Fruits and Veggies - KeDili
+* Mizu's Flowers - KeDili
+* More Recipes - KeDili
+* More Trees - KeDili
 * Starbrew Valley -
+* Tailor Mouse - KeDili
 
 </details>
 
