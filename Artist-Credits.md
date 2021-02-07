@@ -212,7 +212,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Even More Recipes - 
 * Fantasy Crops - moroja
 * Farmer to Florist - SentryNekoAneko
-* Fresh Meat - moroja
+* Fresh Meat - moroja, updated by Onmyoujin
 * Fruits and Veggies - moroja
 * Mizu's Flowers - SentryNekoAneko
 * More Recipes -
