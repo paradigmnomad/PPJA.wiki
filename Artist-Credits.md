@@ -9,9 +9,13 @@
 
 ## Core Members of PPJA
 
+If you're looking to contact somebody about PPJA please only contact core members. Thanks!
+
 - [Paradigmnomad](https://www.nexusmods.com/users/26612284) // [ModDrop](https://www.moddrop.com/stardew-valley/profile/159711)
 
 ## Contributors
+
+These are individuals who have either contributed art, ideas, or their time to helping PPJA.
 
 - [6480](https://www.nexusmods.com/users/55537262)
 - alba.ch
