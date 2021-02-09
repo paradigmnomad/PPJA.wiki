@@ -54,7 +54,7 @@ These are individuals who have either contributed art, ideas, or their time to h
 ## Stock Assets (Paid)
 - [artoftic](https://artoftic.itch.io/pixelart-16x16-fooddrinks)
 - [pixeltier](https://pixeltier.itch.io/pixeltiers-food-rpg-icon-set) 
-- [cyangmou](https://cyangmou.itch.io/pixel-art-food-cooking-1616)
+- [cyangmou](https://cyangmou.itch.io/pixel-art-food-cooking-1616) [2](https://cyangmou.itch.io/pixel-art-alchemy-xxl-1616) [3](https://cyangmou.itch.io/pixel-art-fishing-diving-icons-1616)
 
 ## Translations
 
