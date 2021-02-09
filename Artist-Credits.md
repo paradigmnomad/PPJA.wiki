@@ -99,18 +99,19 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <details>
 <summary><b> French</b> </summary>
 
-* Artisan Valley Machine Goods - MissBaloo74 & Wailwolf
+* Artisan Valley Machine Goods - MissBaloo74, Wailwolf, & Marigii
 * Cannabis Kit - Wailwolf
-* Christmas Sweets - Wailwolf
-* Even More Recipes - Wailwolf
+* Christmas Sweets - Wailwolf & Marigii
+* Even More Recipes - Wailwolf & Marigii
 * Fantasy Crops - Lumina & Wailwolf
-* Farmer to Florist -
-* Fresh Meat - Apatheal & Wailwolf
-* Fruits and Veggies - Maxroxas & Wailwolf
-* Mizu's Flowers - Apatheal & Wailwolf
-* More Recipes - Wailwolf
-* More Trees - Wailwolf
-* Starbrew Valley -
+* Farmer to Florist - Marigii
+* Fresh Meat - Apatheal, Wailwolf, & Marigii
+* Fruits and Veggies - Maxroxas, Wailwolf, & Marigii
+* Mizu's Flowers - Apatheal, Wailwolf & Marigii
+* More Recipes - Wailwolf & Marigii
+* More Trees - Wailwolf & Marigii
+* Starbrew Valley - Marigii
+* Tailor Mouse - Marigii
 
 </details>
 
