@@ -217,12 +217,12 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Even More Recipes - 
 * Fantasy Crops - moroja
 * Farmer to Florist - SentryNekoAneko
-* Fresh Meat - moroja, updated by Onmyoujin
+* Fresh Meat - moroja, updated by Onmyoujin & ponchik86 
 * Fruits and Veggies - moroja
 * Mizu's Flowers - SentryNekoAneko
 * More Recipes -
 * More Trees - moroja
-* Starbrew Valley -
+* Starbrew Valley - ponchik86 
 
 </details>
 
@@ -230,7 +230,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 <summary><b> Turkish</b> </summary>
 
 * Artisan Valley Machine Goods - KeDili
-* Cannabis Kit -
+* Cannabis Kit - KeDili
 * Christmas Sweets - KeDili
 * Even More Recipes - KeDili
 * Fantasy Crops - KeDili
@@ -240,7 +240,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * Mizu's Flowers - KeDili
 * More Recipes - KeDili
 * More Trees - KeDili
-* Starbrew Valley -
+* Starbrew Valley - KeDili
 * Tailor Mouse - KeDili
 
 </details>
