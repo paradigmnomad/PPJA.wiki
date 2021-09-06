@@ -1,34 +1,36 @@
 ## Credits and Thank Yous
 
 - MizuJakkaru, without your [open source sprites](https://community.playstarbound.com/threads/mizus-sprites.136549/) this project would have never began.
-- spacechase0, this entire project was because the framework you created needed content. Thank you for always helping us and being my rubber duck.
+- spacechase0, this entire project was because the framework you created needed content. Thank you for always helping me and being my rubber duck.
+- Pathoschild, for all your work and help with....everything. I think everything covers all you have done for me pretty well.
 - Digus, for creating PFM for us and listening to our requests. You are a lifesaver.
 - ChronicleCherry for hearing our pleas and creating STF. We can't wait to see how else we can use it in the future.
-- Airyn for the original design for the PPJA header.
+- Airyn for the original design concept for the PPJA header.
 - Everyone who has bug tested for us and contributed ideas to this project!
 
 ## Core Members of PPJA
 
 If you're looking to contact somebody about PPJA please only contact core members. Thanks!
 
-- [Paradigmnomad](https://www.nexusmods.com/users/26612284) // [ModDrop](https://www.moddrop.com/stardew-valley/profile/159711)
+- [Paradigmnomad](https://www.nexusmods.com/users/26612284)
+
+** I have retired from modding SDV, please direct all inquiries to either the `Issues` section or Pathoschild. **
 
 ## Contributors
 
-These are individuals who have either contributed art, ideas, or their time to helping PPJA.
+These are individuals who either contributed art, ideas, or their time to helping PPJA.
 
 - [6480](https://www.nexusmods.com/users/55537262)
 - alba.ch
 - Aquilegia
 - ChefRude
 - DaBrixter
-- Eemie ( [Eemie's Crops](https://www.nexusmods.com/stardewvalley/mods/3523) & initial [Mizu's Flowers](https://www.nexusmods.com/stardewvalley/mods/2028) conversion)
+- Eemie ( Initial [Mizu's Flowers](https://www.nexusmods.com/stardewvalley/mods/2028) conversion to CustomCrops)
 - [Geminia](https://www.nexusmods.com/users/52098691)
 - Hadi
 - ichBinCam
 - KAYA
 - Kildarien ( [Farmer to Florist](https://www.nexusmods.com/stardewvalley/mods/2075) )*
-- minervamaga
 - MizuJakkaru
 - peudepeu
 - RabidMuffins
@@ -51,10 +53,41 @@ These are individuals who have either contributed art, ideas, or their time to h
 - gizzymo, for rewriting our MFM letters!
 - Zosa, for their [open source meat and container sprites](https://www.nexusmods.com/stardewvalley/users/55392892?tab=user+files)
 
-## Stock Assets (Paid)
+## Stock Assets 
+### Paid
 - [artoftic](https://artoftic.itch.io/pixelart-16x16-fooddrinks)
 - [pixeltier](https://pixeltier.itch.io/pixeltiers-food-rpg-icon-set) 
 - [cyangmou](https://cyangmou.itch.io/pixel-art-food-cooking-1616) [2](https://cyangmou.itch.io/pixel-art-alchemy-xxl-1616) [3](https://cyangmou.itch.io/pixel-art-fishing-diving-icons-1616)
+- [Cofe_man](https://cofe-man.itch.io/fruit-and-vegetable-item-icons)
+- [anarchisedlute](https://anarchisedlute.itch.io/drinks-tuck-in-food) [2](https://anarchisedlute.itch.io/snacks-collection-tuck-in)
+- [kazzter](https://kazzter-k.itch.io/food-fruits-and-veggies)
+- [Digital Moons](https://digitalmoons.itch.io/pixel-skies)
+- [Szadi art.](https://szadiart.itch.io/craftland)
+
+### Free
+- [bluecarrot16/LPC Fruit Trees](https://opengameart.org/content/lpc-fruit-trees)
+
+<details>
+<summary>Full Credits for LPC Fruit Trees</summary>
+
+"[[LPC] Fruit Trees](https://opengameart.org/content/lpc-fruit-trees)" by bluecarrot16, Joshua Taylor, and cynicmusic. 
+Commissioned by castelonia. 
+CC-BY-SA 3.0 / GPL 3.0
+
+BASED ON:
+
+[Fruit and Veggie Inventory](https://opengameart.org/content/fruit-and-veggie-inventory)
+JT = Joshua Taylor
+CC-BY-SA 3.0 / GPL 3.0 
+
+</details>
+
+- [GamebowGames](https://gamebowgames.itch.io/16x16-small-animals-for-use-with-gbstudio)
+
+#### Why do you use stock assets?
+PPJA began because I saw Mizu's Crops didn't have a home that utilized (at the time) Custom Crops and I wanted to make them more accessible to players. Additionally, I fully believe there's a ton of good art out there that doesn't get noticed because nobody uses it. I do my best, when I'm not lazy, to modify assets to fit the style of SDV better so that they flow more naturally into the world. All stock assets are able to be used as-is and if they are listed as `Paid` I have either used my own money or donations from ko-fi to purchase them. If you wish to use any of the assets listed in the `Paid` packs above you will have to purchase them as well.
+
+Assets listed in the `Free` section can be used without payment but you still must follow their attribution rules.
 
 ## Translations
 
@@ -190,7 +223,7 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 </details>
 
 <details>
-<summary><b> Portuguese</b> </summary>
+<summary><b> Brazillian Portuguese</b> </summary>
 
 * Artisan Valley Machine Goods - Ertila (ertila007) & CHECHEU897777777
 * Cannabis Kit - Ertila (ertila007) & CHECHEU897777777
@@ -261,26 +294,6 @@ A HUGE thank you to our translators and everyone who has submitted a correction.
 * More Trees - hydrangea79
 * Starbrew Valley - hydrangea79
 * Tailor Mouse - motiam
-
-</details>
-
-
-<details>
-<summary><b> Thai</b> </summary>
-
-* Artisan Valley Machine Goods - 
-* Cannabis Kit -
-* Christmas Sweets - 
-* Even More Recipes - 
-* Fantasy Crops - 
-* Farmer to Florist - 
-* Fresh Meat - 
-* Fruits and Veggies - 
-* Mizu's Flowers - 
-* More Recipes - 
-* More Trees - 
-* Starbrew Valley - 
-* Tailor Mouse - 
 
 </details>
 
