@@ -60,7 +60,7 @@ These are individuals who either contributed art, ideas, or their time to helpin
 - [cyangmou](https://cyangmou.itch.io/pixel-art-food-cooking-1616) [2](https://cyangmou.itch.io/pixel-art-alchemy-xxl-1616) [3](https://cyangmou.itch.io/pixel-art-fishing-diving-icons-1616)
 - [Cofe_man](https://cofe-man.itch.io/fruit-and-vegetable-item-icons)
 - [anarchisedlute](https://anarchisedlute.itch.io/drinks-tuck-in-food) [2](https://anarchisedlute.itch.io/snacks-collection-tuck-in)
-- [kazzter](https://kazzter-k.itch.io/food-fruits-and-veggies)
+- [kazzter](https://kazzter-k.itch.io/food-fruits-and-veggies) [2](https://kazzter-k.itch.io/christmas-icons)
 - [Digital Moons](https://digitalmoons.itch.io/pixel-skies)
 - [Szadi art.](https://szadiart.itch.io/craftland)
 
