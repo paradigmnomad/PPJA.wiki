@@ -2,7 +2,7 @@
 
 ![PPJA Header](https://i.imgur.com/HHpqNMs.png)
 
-## Installation and Dependencies
+## Introduction
 
 This is the main hub for Project Populate Json Assets was created by a large team lead by Paradigmnomad. A full list of contributors is included on the [wiki page](https://github.com/paradigmnomad/PPJA/wiki/Artist-Credits). PPJA is now managed by just myself as I have retired from SDV.
 
